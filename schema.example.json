@@ -1,0 +1,70 @@
+[
+  {
+    "name": "customer",
+    "entity": "customer",
+    "routes": "customers",
+    "idType": "uuid",
+    "fields": [
+      {
+        "name": "first_name",
+        "type": "varchar",
+        "length": 100,
+        "nullable": false,
+        "description": "Customer's first name"
+      },
+      {
+        "name": "last_name",
+        "type": "varchar",
+        "length": 100,
+        "nullable": true,
+        "description": "Customer's last name"
+      },
+      {
+        "name": "email",
+        "type": "varchar",
+        "length": 150,
+        "unique": true,
+        "nullable": false,
+        "description": "Unique email address of the customer"
+      },
+      {
+        "name": "phone_number",
+        "type": "varchar",
+        "length": 20,
+        "nullable": true,
+        "description": "Customer's phone number"
+      },
+      {
+        "name": "status",
+        "type": "enum",
+        "enumValues": ["active", "inactive", "banned"],
+        "tsEnumName": "CustomerStatus",
+        "description": "Current status of the customer"
+      },
+      {
+        "name": "birth_date",
+        "type": "date",
+        "nullable": true,
+        "description": "Date of birth of the customer"
+      },
+      {
+        "name": "address",
+        "type": "text",
+        "nullable": true,
+        "description": "Full address of the customer"
+      },
+      {
+        "name": "created_at",
+        "type": "timestamp",
+        "nullable": false,
+        "description": "Record creation timestamp"
+      },
+      {
+        "name": "updated_at",
+        "type": "timestamp",
+        "nullable": true,
+        "description": "Record last update timestamp"
+      }
+    ]
+  }
+]
